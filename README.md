@@ -1,5 +1,7 @@
 # Bouche animée G1 — ESP32 + OLED
 
+![Robot G1 qui souri](./img/Smile.jpg)
+
 Module d'expressivité visuelle pour le Unitree G1 : une bouche animée sur écran OLED, pilotée par un ESP32 en liaison série avec le Jetson du robot, synchronisée avec le pipeline GPT/TTS existant (`g1_agent_interim`).
 
 ## 🧰 Matériel nécessaire
@@ -40,6 +42,8 @@ lib_deps =
 ## 🎯 Objectif
 
 Donner au G1 une expressivité visuelle simple et lisible de loin : la bouche change de forme selon ce que le robot dit ou ressent (neutre au repos, animée quand il parle, expressions selon l'émotion détectée par GPT).
+
+
 
 ## 🛠️ Hardware
 
@@ -108,13 +112,7 @@ main.py
 {"cmd": "emotion", "value": "content"}
 ```
 
-**Série, ESP32 → Jetson :**
-```json
-{"event": "run", "script": "main"}
-{"event": "stop", "script": "main"}
-{"event": "status"}
-{"event": "run", "script": "damping"}
-```
+## Aller plus loin
 
 **Synchronisation avec GPT** (dans `agent/events.py`) :
 - `send_emotion("parle")` → déclenché sur `response.output_audio.delta` (début de la parole)
