@@ -1,7 +1,5 @@
 # Bouche animée G1 — ESP32 + OLED
 
-![Robot G1 qui souri](./img/Smile.jpg)
-
 <p align="center">
   <img src="img/Smile.jpg" alt="Bouche animée en fonctionnement" width="45%">
 </p>
