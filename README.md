@@ -82,17 +82,13 @@ sudo udevadm control --reload-rules && sudo udevadm trigger
 Téléphone/PC (WiFi bureau 192.168.0.x)
       │
       ▼ http://192.168.0.128:8888
-dashboard.py  ←── seul programme à ouvrir /dev/esp32
+launch.py  ←── seul programme à ouvrir /dev/esp32
       │
       ├── Port série /dev/esp32 (USB-C) → ESP32
       │     └── OLED SH1106 1.3" (bouche animée)
       │
-      ├── Socket TCP 127.0.0.1:9876 ← reçoit émotions de main.py
-      │
-      └── subprocess → lance/arrête main.py, modes robot, vision
+      └── Socket TCP 127.0.0.1:9876 ← reçoit émotions de main.py
 
-main.py
-      └── agent/parler_client.py → socket 9876 → dashboard.py → ESP32
 ```
 
 > **Règle importante** : un seul programme (`dashboard.py`) doit avoir la main sur `/dev/esp32` — sinon conflit d'accès au port série.
