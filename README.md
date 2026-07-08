@@ -62,6 +62,9 @@ Donner au G1 une expressivité visuelle simple et lisible de loin : la bouche ch
 
 ### Câblage
 
+![Cablage](./img/cablage.png)
+
+
 ```
 ESP32 WROOM-32          OLED SH1106 1.3"
 ─────────────────       ─────────────────
