@@ -1,6 +1,8 @@
 # Bouche animée G1 — ESP32 + OLED
 
-![Robot G1 qui souri](./img/Smile.jpg)
+<p align="center">
+  <img src="img/Smile.jpg" alt="Bouche animée en fonctionnement" width="45%">
+</p>
 
 Module d'expressivité visuelle pour le Unitree G1 : une bouche animée sur écran OLED, pilotée par un ESP32 en liaison série avec le Jetson du robot, synchronisée avec le pipeline GPT/TTS existant (`g1_agent_interim`).
 
@@ -62,7 +64,10 @@ Donner au G1 une expressivité visuelle simple et lisible de loin : la bouche ch
 
 ### Câblage
 
-![Cablage](./img/cablage.png)
+<p align="center">
+  <img src="img/cablage.png" alt="Bouche animée en fonctionnement" width="65%">
+</p>
+
 
 
 ```
