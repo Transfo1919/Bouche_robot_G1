@@ -20,8 +20,13 @@ Bouche_G1_ESP32/
 │   ├── platformio.ini
 │   └── src/
 │       └── main.cpp
-└── jetson/              → Tourne sur le Jetson du robot
-    └── launch.py
+├── jetson/              → Tourne sur le Jetson du robot
+│   └── launch.py
+│
+└── img
+     ├── cablage.png
+     └── smile.jpg
+
 ```
 
 **`esp32/platformio.ini`** :
